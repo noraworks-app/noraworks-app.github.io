@@ -162,3 +162,4 @@ pubnative.net, 1009458, RESELLER, d641df8625486a7b
 unity.com, 167392460, DIRECT, 96cabb5fbdde37a7
 spinx.biz, 1373698903, RESELLER, 9f2711e9aaa9f992
 taurusx.com, 70097, RESELLER
+google.com, pub-6740764976459136, DIRECT, f08c47fec0942fa0
